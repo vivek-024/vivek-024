@@ -1,12 +1,12 @@
-<!-- Animated Waving Header -->
+<!-- Animated Gear 5 Luffy Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:0891b2&height=210&section=header&text=V%20Vivek&fontSize=52&fontColor=f8fafc&animation=twinkling&fontAlignY=38&desc=AI%20%26%20ML%20Engineer%20%E2%80%A2%20Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%" alt="V Vivek Header Banner" />
+  <img src="https://raw.githubusercontent.com/vivek-024/vivek-024/main/assets/gear5-banner.webp" width="100%" alt="vivek-024 Gear 5 Luffy Animated Banner" />
 </div>
 
 <!-- Animated Typing SVG -->
 <div align="center">
   <a href="https://github.com/vivek-024">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=680&height=48&lines=B.Tech+CSE+(AI+%26+ML)+%40+SRMIST;Building+Full-Stack+%26+AI%2FML+Products;Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Python+%E2%80%A2+Java;Always+Learning+%26+Shipping+Code" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=C084FC&center=true&vCenter=true&multiline=false&width=680&height=48&lines=B.Tech+CSE+(AI+%26+ML)+%40+SRMIST;Building+Full-Stack+%26+AI%2FML+Products;Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Python+%E2%80%A2+Java;Always+Learning+%26+Shipping+Code" alt="Typing SVG" />
   </a>
 </div>
 
@@ -21,7 +21,7 @@
   <a href="https://github.com/vivek-024?tab=repositories">
     <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=vivek-024&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=vivek-024&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="Profile Views" />
 </div>
 
 <br />
@@ -184,5 +184,5 @@ Hi, I'm **Vivek** 👋 — a third-year **B.Tech Computer Science (AI & ML)** st
 
 <!-- Animated Waving Footer -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:312e81,100:0f172a&height=110&section=footer" width="100%" alt="Footer Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:5b21b6,100:090414&height=110&section=footer" width="100%" alt="Footer Wave" />
 </div>
