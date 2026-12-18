@@ -1,0 +1,367 @@
+<svg viewBox="0 0 1280 400" width="1280" height="400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#040612"/>
+      <stop offset="52%" stop-color="#090c21"/>
+      <stop offset="100%" stop-color="#13071d"/>
+    </linearGradient>
+    <radialGradient id="glowRedBg" cx="0.81" cy="0.45" r="0.44">
+      <stop offset="0%" stop-color="#ff1844" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#ff1844" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyanBg" cx="0.20" cy="0.52" r="0.48">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPurpleBg" cx="0.52" cy="1.10" r="0.55">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridPat" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(0,240,255,0.035)" stroke-width="1"/>
+    </pattern>
+    <pattern id="dotsRed" width="13" height="13" patternUnits="userSpaceOnUse">
+      <circle cx="6.5" cy="6.5" r="1.1" fill="rgba(255,30,66,0.12)"/>
+    </pattern>
+    <linearGradient id="nameChrome" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="40%" stop-color="#d8f8ff"/>
+      <stop offset="68%" stop-color="#ffd2db"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff1e42"/>
+      <stop offset="100%" stop-color="#00f0ff"/>
+    </linearGradient>
+    <linearGradient id="suitRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff2e52"/>
+      <stop offset="52%" stop-color="#d61133"/>
+      <stop offset="100%" stop-color="#7a051a"/>
+    </linearGradient>
+    <linearGradient id="suitRedDark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e3193b"/>
+      <stop offset="100%" stop-color="#7d071b"/>
+    </linearGradient>
+    <linearGradient id="suitBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#223e8f"/>
+      <stop offset="55%" stop-color="#101f4f"/>
+      <stop offset="100%" stop-color="#060b21"/>
+    </linearGradient>
+    <filter id="glowCyan" x="-60%" y="-20%" width="220%" height="140%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="spideyShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="-5" dy="9" stdDeviation="8" flood-color="#000000" flood-opacity="0.7"/>
+    </filter>
+    <style>
+      @keyframes spideySway {
+        0%, 100% { transform: translate(1038px, 0px) rotate(0deg); }
+        25% { transform: translate(1038px, 0px) rotate(2.5deg); }
+        75% { transform: translate(1038px, 0px) rotate(-2.5deg); }
+      }
+      @keyframes spideyDrop {
+        0%, 4% { transform: translate(0px, -28px); }
+        24% { transform: translate(0px, 152px); }
+        28% { transform: translate(0px, 141px); }
+        33% { transform: translate(0px, 146px); }
+        48% { transform: translate(0px, 150px); }
+        64% { transform: translate(0px, 140px); }
+        68% { transform: translate(0px, 144px); }
+        95%, 100% { transform: translate(0px, -28px); }
+      }
+      @keyframes webStretch {
+        0%, 4% { transform: scaleY(0.08); }
+        24% { transform: scaleY(1.05); }
+        28% { transform: scaleY(0.98); }
+        33% { transform: scaleY(1.01); }
+        48% { transform: scaleY(1.04); }
+        64% { transform: scaleY(0.97); }
+        68% { transform: scaleY(1.00); }
+        95%, 100% { transform: scaleY(0.08); }
+      }
+      @keyframes senseFlash {
+        0%, 33%, 55%, 100% { opacity: 0; }
+        38%, 48% { opacity: 0.95; }
+        43% { opacity: 0.35; }
+      }
+      @keyframes eyeSquint {
+        0%, 38%, 62%, 100% { transform: scaleY(1); }
+        50% { transform: scaleY(0.55); }
+      }
+      .rig { animation: spideySway 4s ease-in-out infinite; }
+      .bodyDrop { animation: spideyDrop 4s ease-in-out infinite; }
+      .webLineAnim { transform-origin: 0px 0px; animation: webStretch 4s ease-in-out infinite; }
+      .senseAnim { animation: senseFlash 4s ease-in-out infinite; }
+      .eyeSquintAnim { transform-origin: 0px 3px; animation: eyeSquint 4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="400" fill="url(#bgGrad)"/>
+  <rect width="1280" height="400" fill="url(#glowRedBg)"/>
+  <rect width="1280" height="400" fill="url(#glowCyanBg)"/>
+  <rect width="1280" height="400" fill="url(#glowPurpleBg)"/>
+  <rect width="1280" height="400" fill="url(#gridPat)"/>
+  <rect x="780" y="0" width="500" height="400" fill="url(#dotsRed)" opacity="0.7"/>
+
+  <!-- Neural-Web Constellation -->
+  <g opacity="0.58">
+    <line x1="60" y1="40" x2="160" y2="28" stroke="rgba(0,240,255,0.22)" stroke-width="1.1"/>
+    <line x1="160" y1="28" x2="260" y2="62" stroke="rgba(255,30,66,0.20)" stroke-width="1.1"/>
+    <line x1="60" y1="40" x2="115" y2="115" stroke="rgba(0,240,255,0.22)" stroke-width="1.1"/>
+    <line x1="160" y1="28" x2="115" y2="115" stroke="rgba(255,30,66,0.20)" stroke-width="1.1"/>
+    <line x1="260" y1="62" x2="115" y2="115" stroke="rgba(0,240,255,0.22)" stroke-width="1.1"/>
+    <line x1="115" y1="115" x2="35" y2="185" stroke="rgba(255,30,66,0.20)" stroke-width="1.1"/>
+    <line x1="35" y1="185" x2="130" y2="290" stroke="rgba(0,240,255,0.22)" stroke-width="1.1"/>
+    <line x1="130" y1="290" x2="65" y2="355" stroke="rgba(255,30,66,0.20)" stroke-width="1.1"/>
+    <line x1="130" y1="290" x2="220" y2="350" stroke="rgba(0,240,255,0.22)" stroke-width="1.1"/>
+    <line x1="65" y1="355" x2="220" y2="350" stroke="rgba(255,30,66,0.20)" stroke-width="1.1"/>
+    <line x1="220" y1="350" x2="340" y2="325" stroke="rgba(0,240,255,0.22)" stroke-width="1.1"/>
+    <line x1="340" y1="325" x2="470" y2="360" stroke="rgba(255,30,66,0.20)" stroke-width="1.1"/>
+    <line x1="760" y1="55" x2="860" y2="30" stroke="rgba(0,240,255,0.22)" stroke-width="1.1"/>
+    <line x1="860" y1="30" x2="930" y2="95" stroke="rgba(255,30,66,0.20)" stroke-width="1.1"/>
+    <line x1="760" y1="55" x2="820" y2="145" stroke="rgba(0,240,255,0.22)" stroke-width="1.1"/>
+    <line x1="930" y1="95" x2="820" y2="145" stroke="rgba(255,30,66,0.20)" stroke-width="1.1"/>
+    <line x1="1180" y1="45" x2="1235" y2="130" stroke="rgba(0,240,255,0.22)" stroke-width="1.1"/>
+    <line x1="1235" y1="130" x2="1160" y2="220" stroke="rgba(255,30,66,0.20)" stroke-width="1.1"/>
+    <line x1="1160" y1="220" x2="1220" y2="315" stroke="rgba(0,240,255,0.22)" stroke-width="1.1"/>
+    <line x1="1220" y1="315" x2="1110" y2="360" stroke="rgba(255,30,66,0.20)" stroke-width="1.1"/>
+    <line x1="1110" y1="360" x2="910" y2="345" stroke="rgba(0,240,255,0.22)" stroke-width="1.1"/>
+    <circle cx="60" cy="40" r="2.6" fill="#00f0ff" opacity="0.75"/>
+    <circle cx="160" cy="28" r="1.8" fill="#ff1e42" opacity="0.75"/>
+    <circle cx="260" cy="62" r="1.8" fill="#00f0ff" opacity="0.75"/>
+    <circle cx="115" cy="115" r="2.6" fill="#ff1e42" opacity="0.75"/>
+    <circle cx="35" cy="185" r="1.8" fill="#00f0ff" opacity="0.75"/>
+    <circle cx="130" cy="290" r="1.8" fill="#ff1e42" opacity="0.75"/>
+    <circle cx="65" cy="355" r="2.6" fill="#00f0ff" opacity="0.75"/>
+    <circle cx="220" cy="350" r="1.8" fill="#ff1e42" opacity="0.75"/>
+    <circle cx="340" cy="325" r="1.8" fill="#00f0ff" opacity="0.75"/>
+    <circle cx="470" cy="360" r="2.6" fill="#ff1e42" opacity="0.75"/>
+    <circle cx="760" cy="55" r="1.8" fill="#00f0ff" opacity="0.75"/>
+    <circle cx="860" cy="30" r="1.8" fill="#ff1e42" opacity="0.75"/>
+    <circle cx="930" cy="95" r="2.6" fill="#00f0ff" opacity="0.75"/>
+    <circle cx="820" cy="145" r="1.8" fill="#ff1e42" opacity="0.75"/>
+    <circle cx="1180" cy="45" r="1.8" fill="#00f0ff" opacity="0.75"/>
+    <circle cx="1235" cy="130" r="2.6" fill="#ff1e42" opacity="0.75"/>
+    <circle cx="1160" cy="220" r="1.8" fill="#00f0ff" opacity="0.75"/>
+    <circle cx="1220" cy="315" r="1.8" fill="#ff1e42" opacity="0.75"/>
+    <circle cx="1110" cy="360" r="2.6" fill="#00f0ff" opacity="0.75"/>
+    <circle cx="910" cy="345" r="1.8" fill="#ff1e42" opacity="0.75"/>
+    <path d="M1210,0 Q1229.6,50.4 1280,70" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    <path d="M1150,0 Q1186.4,93.6 1280,130" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    <path d="M1085,0 Q1139.6,140.4 1280,195" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    <line x1="1280" y1="0" x2="1085" y2="120" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+    <line x1="1280" y1="0" x2="1150" y2="185" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  </g>
+
+  <!-- Typography: V VIVEK (Syne 800 vectorized) + AI & ML ENGINEER (Chakra Petch 700 vectorized) -->
+  <g transform="translate(84, 198)">
+    <!-- Cyan & Crimson Spider-Verse Chromatic Layers -->
+    <g fill="#00f0ff" opacity="0.82" transform="translate(-4, 2.5)">
+      <path d="M408 0 20 640H302L633 25H531L862 640H1140L756 0Z" transform="translate(0.00, 0) scale(0.084000, -0.084000)"/>
+      <path d="M408 0 20 640H302L633 25H531L862 640H1140L756 0Z" transform="translate(131.48, 0) scale(0.084000, -0.084000)"/>
+      <path d="M85 640H335V0H85Z" transform="translate(232.92, 0) scale(0.084000, -0.084000)"/>
+      <path d="M408 0 20 640H302L633 25H531L862 640H1140L756 0Z" transform="translate(272.20, 0) scale(0.084000, -0.084000)"/>
+      <path d="M320 270V190H1080V0H70V640H1078V450H320V370H940V270Z" transform="translate(373.64, 0) scale(0.084000, -0.084000)"/>
+      <path d="M603 315V371L1180 0H808L318 340L770 640H1126ZM70 640H320V0H70Z" transform="translate(473.40, 0) scale(0.084000, -0.084000)"/>
+    </g>
+    <g fill="#ff1e42" opacity="0.86" transform="translate(4, -2.5)">
+      <path d="M408 0 20 640H302L633 25H531L862 640H1140L756 0Z" transform="translate(0.00, 0) scale(0.084000, -0.084000)"/>
+      <path d="M408 0 20 640H302L633 25H531L862 640H1140L756 0Z" transform="translate(131.48, 0) scale(0.084000, -0.084000)"/>
+      <path d="M85 640H335V0H85Z" transform="translate(232.92, 0) scale(0.084000, -0.084000)"/>
+      <path d="M408 0 20 640H302L633 25H531L862 640H1140L756 0Z" transform="translate(272.20, 0) scale(0.084000, -0.084000)"/>
+      <path d="M320 270V190H1080V0H70V640H1078V450H320V370H940V270Z" transform="translate(373.64, 0) scale(0.084000, -0.084000)"/>
+      <path d="M603 315V371L1180 0H808L318 340L770 640H1126ZM70 640H320V0H70Z" transform="translate(473.40, 0) scale(0.084000, -0.084000)"/>
+    </g>
+    <g fill="url(#nameChrome)">
+      <path d="M408 0 20 640H302L633 25H531L862 640H1140L756 0Z" transform="translate(0.00, 0) scale(0.084000, -0.084000)"/>
+      <path d="M408 0 20 640H302L633 25H531L862 640H1140L756 0Z" transform="translate(131.48, 0) scale(0.084000, -0.084000)"/>
+      <path d="M85 640H335V0H85Z" transform="translate(232.92, 0) scale(0.084000, -0.084000)"/>
+      <path d="M408 0 20 640H302L633 25H531L862 640H1140L756 0Z" transform="translate(272.20, 0) scale(0.084000, -0.084000)"/>
+      <path d="M320 270V190H1080V0H70V640H1078V450H320V370H940V270Z" transform="translate(373.64, 0) scale(0.084000, -0.084000)"/>
+      <path d="M603 315V371L1180 0H808L318 340L770 640H1126ZM70 640H320V0H70Z" transform="translate(473.40, 0) scale(0.084000, -0.084000)"/>
+    </g>
+  </g>
+
+  <g transform="translate(84, 256)">
+    <rect x="0" y="-12" width="54" height="4" rx="2" fill="url(#barGrad)"/>
+    <g transform="translate(72, 0)">
+      <g fill="#00f0ff" opacity="0.6" transform="translate(-1.5, 0)">
+        <path d="M261 700H385L641 0H503L446 155H200L143 0H5ZM416 267 323 533H321L231 267Z" transform="translate(0.00, 0) scale(0.027000, -0.027000)"/>
+      <path d="M70 700H206V0H70Z" transform="translate(25.94, 0) scale(0.027000, -0.027000)"/>
+      <path d="M50 107V297L112 360L79 394V592L186 700H454L559 594V520H427V552L396 584H242L211 552V436L244 402H458V468H586V402H652V288H588V108L481 0H157ZM423 116 456 150V288H215L182 255V149L215 116Z" transform="translate(57.74, 0) scale(0.027000, -0.027000)"/>
+      <path d="M65 700H191L399 248H401L610 700H736V0H605V426H603L442 98H358L198 426H196V0H65Z" transform="translate(99.96, 0) scale(0.027000, -0.027000)"/>
+      <path d="M65 700H201V115H551V0H65Z" transform="translate(130.08, 0) scale(0.027000, -0.027000)"/>
+      <path d="M65 700H571V585H201V408H542V295H201V115H571V0H65Z" transform="translate(169.57, 0) scale(0.027000, -0.027000)"/>
+      <path d="M65 700H187L499 225H501V700H632V0H510L198 474H196V0H65Z" transform="translate(194.44, 0) scale(0.027000, -0.027000)"/>
+      <path d="M55 115V585L170 700H518L631 587V480H495V537L448 584H242L191 533V167L242 116H450L499 165V274H349V390H631V115L516 0H170Z" transform="translate(221.75, 0) scale(0.027000, -0.027000)"/>
+      <path d="M70 700H206V0H70Z" transform="translate(248.51, 0) scale(0.027000, -0.027000)"/>
+      <path d="M65 700H187L499 225H501V700H632V0H510L198 474H196V0H65Z" transform="translate(264.46, 0) scale(0.027000, -0.027000)"/>
+      <path d="M65 700H571V585H201V408H542V295H201V115H571V0H65Z" transform="translate(291.78, 0) scale(0.027000, -0.027000)"/>
+      <path d="M65 700H571V585H201V408H542V295H201V115H571V0H65Z" transform="translate(316.64, 0) scale(0.027000, -0.027000)"/>
+      <path d="M615 232V0H479V201L419 268H201V0H65V700H504L611 592V380L543 311ZM201 380H442L477 415V551L442 586H201Z" transform="translate(341.50, 0) scale(0.027000, -0.027000)"/>
+      </g>
+      <g fill="#ff1e42" opacity="0.6" transform="translate(1.5, 0)">
+        <path d="M261 700H385L641 0H503L446 155H200L143 0H5ZM416 267 323 533H321L231 267Z" transform="translate(0.00, 0) scale(0.027000, -0.027000)"/>
+      <path d="M70 700H206V0H70Z" transform="translate(25.94, 0) scale(0.027000, -0.027000)"/>
+      <path d="M50 107V297L112 360L79 394V592L186 700H454L559 594V520H427V552L396 584H242L211 552V436L244 402H458V468H586V402H652V288H588V108L481 0H157ZM423 116 456 150V288H215L182 255V149L215 116Z" transform="translate(57.74, 0) scale(0.027000, -0.027000)"/>
+      <path d="M65 700H191L399 248H401L610 700H736V0H605V426H603L442 98H358L198 426H196V0H65Z" transform="translate(99.96, 0) scale(0.027000, -0.027000)"/>
+      <path d="M65 700H201V115H551V0H65Z" transform="translate(130.08, 0) scale(0.027000, -0.027000)"/>
+      <path d="M65 700H571V585H201V408H542V295H201V115H571V0H65Z" transform="translate(169.57, 0) scale(0.027000, -0.027000)"/>
+      <path d="M65 700H187L499 225H501V700H632V0H510L198 474H196V0H65Z" transform="translate(194.44, 0) scale(0.027000, -0.027000)"/>
+      <path d="M55 115V585L170 700H518L631 587V480H495V537L448 584H242L191 533V167L242 116H450L499 165V274H349V390H631V115L516 0H170Z" transform="translate(221.75, 0) scale(0.027000, -0.027000)"/>
+      <path d="M70 700H206V0H70Z" transform="translate(248.51, 0) scale(0.027000, -0.027000)"/>
+      <path d="M65 700H187L499 225H501V700H632V0H510L198 474H196V0H65Z" transform="translate(264.46, 0) scale(0.027000, -0.027000)"/>
+      <path d="M65 700H571V585H201V408H542V295H201V115H571V0H65Z" transform="translate(291.78, 0) scale(0.027000, -0.027000)"/>
+      <path d="M65 700H571V585H201V408H542V295H201V115H571V0H65Z" transform="translate(316.64, 0) scale(0.027000, -0.027000)"/>
+      <path d="M615 232V0H479V201L419 268H201V0H65V700H504L611 592V380L543 311ZM201 380H442L477 415V551L442 586H201Z" transform="translate(341.50, 0) scale(0.027000, -0.027000)"/>
+      </g>
+      <g fill="#e4f9ff">
+        <path d="M261 700H385L641 0H503L446 155H200L143 0H5ZM416 267 323 533H321L231 267Z" transform="translate(0.00, 0) scale(0.027000, -0.027000)"/>
+      <path d="M70 700H206V0H70Z" transform="translate(25.94, 0) scale(0.027000, -0.027000)"/>
+      <path d="M50 107V297L112 360L79 394V592L186 700H454L559 594V520H427V552L396 584H242L211 552V436L244 402H458V468H586V402H652V288H588V108L481 0H157ZM423 116 456 150V288H215L182 255V149L215 116Z" transform="translate(57.74, 0) scale(0.027000, -0.027000)"/>
+      <path d="M65 700H191L399 248H401L610 700H736V0H605V426H603L442 98H358L198 426H196V0H65Z" transform="translate(99.96, 0) scale(0.027000, -0.027000)"/>
+      <path d="M65 700H201V115H551V0H65Z" transform="translate(130.08, 0) scale(0.027000, -0.027000)"/>
+      <path d="M65 700H571V585H201V408H542V295H201V115H571V0H65Z" transform="translate(169.57, 0) scale(0.027000, -0.027000)"/>
+      <path d="M65 700H187L499 225H501V700H632V0H510L198 474H196V0H65Z" transform="translate(194.44, 0) scale(0.027000, -0.027000)"/>
+      <path d="M55 115V585L170 700H518L631 587V480H495V537L448 584H242L191 533V167L242 116H450L499 165V274H349V390H631V115L516 0H170Z" transform="translate(221.75, 0) scale(0.027000, -0.027000)"/>
+      <path d="M70 700H206V0H70Z" transform="translate(248.51, 0) scale(0.027000, -0.027000)"/>
+      <path d="M65 700H187L499 225H501V700H632V0H510L198 474H196V0H65Z" transform="translate(264.46, 0) scale(0.027000, -0.027000)"/>
+      <path d="M65 700H571V585H201V408H542V295H201V115H571V0H65Z" transform="translate(291.78, 0) scale(0.027000, -0.027000)"/>
+      <path d="M65 700H571V585H201V408H542V295H201V115H571V0H65Z" transform="translate(316.64, 0) scale(0.027000, -0.027000)"/>
+      <path d="M615 232V0H479V201L419 268H201V0H65V700H504L611 592V380L543 311ZM201 380H442L477 415V551L442 586H201Z" transform="translate(341.50, 0) scale(0.027000, -0.027000)"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Organic Web Anchor Splat at Ceiling -->
+  <g transform="translate(1038, 0)">
+    <path d="M-32,0 C-18,6 -8,10 0,16 C8,10 18,6 32,0" fill="none" stroke="rgba(225,248,255,0.45)" stroke-width="1.3"/>
+    <path d="M-18,0 Q-6,8 0,14 Q6,8 18,0" fill="none" stroke="rgba(255,255,255,0.65)" stroke-width="1.4"/>
+    <path d="M-42,0 L0,6 L42,0 M-24,0 L0,11 L24,0" stroke="rgba(210,245,255,0.38)" stroke-width="1" fill="none"/>
+    <circle cx="0" cy="3" r="3.2" fill="#ffffff" filter="url(#glowCyan)"/>
+  </g>
+
+  <!-- Spider-Man Pendulum Rig -->
+  <g class="rig" transform="translate(1038, 0)">
+    <g class="webLineAnim">
+      <line x1="0" y1="0" x2="0" y2="160" stroke="#00f0ff" stroke-width="5.5" stroke-opacity="0.28" stroke-linecap="round"/>
+      <line x1="0" y1="0" x2="0" y2="160" stroke="#eefaff" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+
+    <g class="bodyDrop" filter="url(#spideyShadow)">
+      <!-- Hooked Right Leg -->
+      <path d="M8,62 C24,50 34,36 28,20 C23,7 9,4 1,-3 L-7,2 C2,10 13,15 15,25 C17,34 6,43 -4,54 Z"
+            fill="url(#suitBlue)" stroke="#05060c" stroke-width="2.3" stroke-linejoin="round"/>
+      <path d="M28,20 C23,7 9,4 1,-3 L-7,2 C2,10 13,15 15,24 L27,25 Z"
+            fill="url(#suitRed)" stroke="#05060c" stroke-width="2.1" stroke-linejoin="round"/>
+      <path d="M13,14 L24,12 M7,7 L18,5" stroke="#180409" stroke-width="1.1"/>
+
+      <!-- Tucked Left Leg -->
+      <path d="M-8,68 C-28,57 -43,43 -36,24 C-31,11 -14,12 -3,4 L5,11 C-6,19 -19,21 -21,29 C-23,38 -11,47 3,56 Z"
+            fill="url(#suitBlue)" stroke="#05060c" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M-36,24 C-31,11 -14,11 -2,3 L5,10 C-6,19 -18,21 -21,28 Z"
+            fill="url(#suitRed)" stroke="#05060c" stroke-width="2.1" stroke-linejoin="round"/>
+      <path d="M-25,18 L-14,22 M-16,11 L-7,16" stroke="#180409" stroke-width="1.1"/>
+
+      <!-- Pelvis & Belt -->
+      <path d="M-15,54 C-16,66 -15,76 -13,82 L13,82 C15,76 16,66 15,54 Z"
+            fill="url(#suitBlue)" stroke="#05060c" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M-7,55 L7,55 L10,82 L-10,82 Z"
+            fill="url(#suitRed)" stroke="#05060c" stroke-width="1.8"/>
+
+      <!-- Torso -->
+      <path d="M-13,81 C-23,95 -34,112 -36,130 C-20,136 20,136 36,130 C34,112 23,95 13,81 Z"
+            fill="url(#suitBlue)" stroke="#05060c" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M-10,81 L10,81 C16,95 24,112 31,129 C16,135 -16,135 -31,129 C-24,112 -16,95 -10,81 Z"
+            fill="url(#suitRed)" stroke="#05060c" stroke-width="2"/>
+      <g stroke="#1a0308" stroke-width="1.05" fill="none" opacity="0.82">
+        <path d="M0,82 L0,133"/>
+        <path d="M-7,83 C-11,100 -18,116 -24,130"/>
+        <path d="M7,83 C11,100 18,116 24,130"/>
+        <path d="M-13,94 Q0,99 13,94"/>
+        <path d="M-19,108 Q0,114 19,108"/>
+        <path d="M-26,122 Q0,128 26,122"/>
+      </g>
+
+      <!-- Spider Emblem -->
+      <g transform="translate(0, 108) scale(0.96)">
+        <ellipse cx="0" cy="-2" rx="3.8" ry="5.6" fill="#07080f"/>
+        <circle cx="0" cy="5.5" r="2.6" fill="#07080f"/>
+        <path d="M-3,2 L-11,10 L-13,16 M3,2 L11,10 L13,16" stroke="#07080f" stroke-width="1.7" fill="none" stroke-linecap="round"/>
+        <path d="M-3,0 L-13,3 L-16,9 M3,0 L13,3 L16,9" stroke="#07080f" stroke-width="1.7" fill="none" stroke-linecap="round"/>
+        <path d="M-3,-2 L-13,-6 L-14,-13 M3,-2 L13,-6 L14,-13" stroke="#07080f" stroke-width="1.7" fill="none" stroke-linecap="round"/>
+        <path d="M-2,-4 L-9,-12 L-8,-17 M2,-4 L9,-12 L8,-17" stroke="#07080f" stroke-width="1.7" fill="none" stroke-linecap="round"/>
+      </g>
+
+      <!-- Left Arm (Thwip Pose) -->
+      <path d="M-33,125 C-46,133 -50,152 -43,167 L-31,164 C-35,152 -32,140 -23,133 Z"
+            fill="url(#suitBlue)" stroke="#05060c" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M-34,125 C-43,132 -46,144 -42,155 L-34,152 C-36,144 -33,135 -26,130 Z"
+            fill="url(#suitRed)" stroke="#05060c" stroke-width="1.5"/>
+      <path d="M-43,165 C-40,180 -34,193 -27,204 L-17,199 C-22,188 -27,176 -29,164 Z"
+            fill="url(#suitRed)" stroke="#05060c" stroke-width="2.1" stroke-linejoin="round"/>
+      <rect x="-35" y="187" width="12" height="4.5" rx="1.5" transform="rotate(-19 -29 189)" fill="#151f38" stroke="#00f0ff" stroke-width="0.9"/>
+      <path d="M-27,202 L-33,215 L-28,216 L-23,205 L-20,210 L-16,209 L-15,216 L-11,214 L-17,199 Z"
+            fill="url(#suitRed)" stroke="#05060c" stroke-width="1.7" stroke-linejoin="round"/>
+
+      <!-- Right Arm -->
+      <path d="M33,125 C48,132 56,147 49,161 L37,157 C41,147 36,139 25,133 Z"
+            fill="url(#suitBlue)" stroke="#05060c" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M34,125 C45,132 50,143 47,153 L39,150 C41,143 36,136 28,130 Z"
+            fill="url(#suitRed)" stroke="#05060c" stroke-width="1.5"/>
+      <path d="M49,160 C44,174 30,180 19,177 L19,166 C26,167 35,163 37,155 Z"
+            fill="url(#suitRed)" stroke="#05060c" stroke-width="2.1" stroke-linejoin="round"/>
+      <rect x="25" y="165" width="5" height="12" rx="1.5" transform="rotate(10 27 171)" fill="#151f38" stroke="#00f0ff" stroke-width="0.9"/>
+      <path d="M19,166 C13,166 10,170 11,175 C13,179 17,179 21,177 Z"
+            fill="url(#suitRed)" stroke="#05060c" stroke-width="1.8"/>
+
+      <!-- Neck -->
+      <path d="M-9,132 L9,132 L8,146 L-8,146 Z"
+            fill="url(#suitRedDark)" stroke="#05060c" stroke-width="2"/>
+
+      <!-- Upside-down Mask -->
+      <g transform="translate(0, 168) rotate(-4)">
+        <path d="M0,-24 C15,-24 22,-15 21,-1 C20,12 11,25 0,26 C-11,25 -20,12 -21,-1 C-22,-15 -15,-24 0,-24 Z"
+              fill="url(#suitRed)" stroke="#05060c" stroke-width="2.5" stroke-linejoin="round"/>
+        <g stroke="#1c0409" stroke-width="1.05" fill="none" opacity="0.82">
+          <path d="M0,-24 L0,26"/>
+          <path d="M-11,-21 L-4,0 L-9,21"/>
+          <path d="M11,-21 L4,0 L9,21"/>
+          <path d="M-20,-8 L0,1 L20,-8"/>
+          <path d="M-20,6 L0,2 L20,6"/>
+          <path d="M-15,-14 Q0,-10 15,-14"/>
+          <path d="M-19,-3 Q0,1 19,-3"/>
+          <path d="M-14,13 Q0,16 14,13"/>
+        </g>
+        <g class="eyeSquintAnim">
+          <path d="M-2.5,2.5 C-5.5,-5.5 -14,-10 -17.5,-6 C-19.5,-3 -16,8.5 -8.5,12 C-4.2,14 -1.8,9 -2.5,2.5 Z"
+                fill="#07080f" stroke="#05060c" stroke-width="1"/>
+          <path d="M-4.2,2.2 C-6.8,-3.8 -12.8,-7 -15,-4.4 C-16.6,-2 -13.6,6.8 -8.2,9.5 C-4.8,11 -3.4,7.6 -4.2,2.2 Z"
+                fill="#ffffff"/>
+          <path d="M2.5,2.5 C5.5,-5.5 14,-10 17.5,-6 C19.5,-3 16,8.5 8.5,12 C4.2,14 1.8,9 2.5,2.5 Z"
+                fill="#07080f" stroke="#05060c" stroke-width="1"/>
+          <path d="M4.2,2.2 C6.8,-3.8 12.8,-7 15,-4.4 C16.6,-2 13.6,6.8 8.2,9.5 C4.8,11 3.4,7.6 4.2,2.2 Z"
+                fill="#ffffff"/>
+        </g>
+      </g>
+
+      <!-- Spider-Sense Sparks -->
+      <g class="senseAnim">
+        <path d="M-30,152 L-42,146 L-36,140 L-49,134" stroke="#00f0ff" stroke-width="2.5" fill="none" stroke-linecap="round" filter="url(#glowCyan)"/>
+        <path d="M-29,176 L-43,179 L-38,185 L-52,189" stroke="#ffdf5d" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+        <path d="M30,152 L42,146 L36,140 L49,134" stroke="#ff1e42" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <path d="M29,176 L43,179 L38,185 L52,189" stroke="#ffdf5d" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Subtle Frame Border -->
+  <rect x="10" y="10" width="1260" height="380" rx="14" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="70" y="9.5" width="260" height="2" fill="url(#barGrad)" opacity="0.7"/>
+  <rect x="950" y="389.5" width="260" height="2" fill="url(#barGrad)" opacity="0.7"/>
+</svg>

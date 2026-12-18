@@ -1,6 +1,6 @@
-<!-- Animated Gear 5 Luffy Header Banner -->
+<!-- Animated Spider-Man Header Banner -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/vivek-024/vivek-024/main/assets/gear5-banner.webp" width="100%" alt="vivek-024 Gear 5 Luffy Animated Banner" />
+  <img src="https://raw.githubusercontent.com/vivek-024/vivek-024/main/assets/spiderman-banner.webp" width="100%" alt="V VIVEK - AI & ML Engineer Spider-Man Animated Banner" />
 </div>
 
 <!-- Animated Typing SVG -->
